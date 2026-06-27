@@ -1,4 +1,5 @@
-*
-!*/
-!*.cpp
-!.gitignore
+.DS_Store
+tempCodeRunnerFile*
+*.out
+*.exe
+*.o
